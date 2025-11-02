@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Event Registration Form</h1>
+    <form id="eventForm">
+      <label>Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label>Phone Number</label>
+      <input type="text" id="phone" placeholder="Enter your phone number" required />
+
+      <label>Select Event</label>
+      <select id="event" required>
+        <option value="">-- Choose an Event --</option>
+        <option value="Bug Bash">🐞 Bug Bash</option>
+        <option value="Echo Coding">💻 Echo Coding</option>
+        <option value="Design Sprint">🎨 Design Sprint</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p id="responseMsg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
